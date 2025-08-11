@@ -42,7 +42,7 @@ export default function DicomFetcher({method}) {
                 onChange={handleUrlChange}
             />
             {!isValid && <div className="dicom-fetcher__error-message">Please enter a valid S3 URL</div>}
-            <button lassName="dicom-fetcher__button" onClick={handleSubmit}>Send</button>
+            <button className="dicom-fetcher__button" onClick={handleSubmit}>Send</button>
         </div>
     );
 }
