@@ -1,22 +1,28 @@
 import './App.css';
+import DicomFetcher from "./components/dicom-fetcher/DicomFetcher";
 
 function App() {
+  function createMetaDataArea() {
+    return (
+        <section className="app__dicom-metadata"></section>
+    );
+  }
+
+  function createSpinner() {
+    return (
+        <section className="app__dicom-metadata"></section>
+    );
+  }
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src='/aidoc-logo-full-color.png' width='192' alt="logo" />
-        <p>
-          ### Placeholder for your components ###
-        </p>
-        <a
-          className="App-link"
-          href="https://www.aidoc.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Always on AI
-        </a>
-      </header>
+        <section className="app__url-box">
+            <DicomFetcher />
+        </section>
+
+      <section className="app__error-messages">
+
+      </section>
     </div>
   );
 }
