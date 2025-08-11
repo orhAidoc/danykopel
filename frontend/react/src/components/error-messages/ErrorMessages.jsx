@@ -1,3 +1,5 @@
+import './ErrorMEssages.css'
+
 export default function ErrorMessages({errors = []}) {
     return (
         <ul className="error-messages">

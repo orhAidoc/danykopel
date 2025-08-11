@@ -1,0 +1,25 @@
+.dicom-fetcher {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+}
+
+.dicom-fetcher__input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.dicom-fetcher__input.invalid {
+    border-color: #ff0000;
+    background-color: #fff0f0;
+}
+
+.dicom-fetcher__error-message {
+    color: #ff0000;
+    font-size: 0.875rem;
+    margin-top: -4px;
+}

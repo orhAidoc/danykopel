@@ -33,16 +33,16 @@ export default function DicomFetcher({method}) {
     };
 
     return (
-        <div className="dicom-fetcher-container">
+        <div className="dicom-fetcher">
             <input 
                 type="text" 
-                className={`dicom-fetcher ${!isValid ? 'invalid' : ''}`}
+                className={`dicom-fetcher__input ${!isValid ? 'invalid' : ''}`}
                 placeholder="Enter S3 URL (s3://bucket-name/path or https://bucket.s3.region.amazonaws.com/path)" 
                 value={url}
                 onChange={handleUrlChange}
             />
-            {!isValid && <div className="error-message">Please enter a valid S3 URL</div>}
-            <button onClick={handleSubmit}>Send</button>
+            {!isValid && <div className="dicom-fetcher__error-message">Please enter a valid S3 URL</div>}
+            <button lassName="dicom-fetcher__button" onClick={handleSubmit}>Send</button>
         </div>
     );
 }

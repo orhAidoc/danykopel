@@ -1,4 +1,9 @@
 .error-messages {
-    border: solid 2px #FF0000;
+    padding: 25px;
+    color: #FF0000;
+    display: inline-block;
+}
 
+.error-messages__error {
+    list-style: none;
 }
